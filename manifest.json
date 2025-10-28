@@ -1,0 +1,82 @@
+{
+  "name": "DualNeedleGauge",
+  "organization": "Miguel Barretto",
+  "description": "Gauge with configurable color bands and two needles",
+  "logoUrl": "https://www.gstatic.com/datastudio/connector/gviz_logo.png",
+  "supportUrl": "https://datastudio.google.com/",
+  "resources": {
+    "js": ["index.js"],
+    "html": ["index.html"]
+  },
+  "data": {
+    "metrics": [
+      {"id": "value1", "label": "Primary Needle Value"},
+      {"id": "value2", "label": "Secondary Needle Value"}
+    ],
+    "dimensions": [
+      {"id": "device", "label": "Device"}
+    ]
+  },
+  "style": {
+    "gaugeMin": {
+      "label": "Minimum Value",
+      "type": "NUMBER",
+      "defaultValue": 0
+    },
+    "gaugeMax": {
+      "label": "Maximum Value",
+      "type": "NUMBER",
+      "defaultValue": 40
+    },
+    "band1Min": {
+      "label": "Band 1 Start",
+      "type": "NUMBER",
+      "defaultValue": 0
+    },
+    "band1Max": {
+      "label": "Band 1 End",
+      "type": "NUMBER",
+      "defaultValue": 10
+    },
+    "band1Color": {
+      "label": "Band 1 Color",
+      "type": "COLOR",
+      "defaultValue": "#4f81bd"
+    },
+    "band2Min": {
+      "label": "Band 2 Start",
+      "type": "NUMBER",
+      "defaultValue": 10
+    },
+    "band2Max": {
+      "label": "Band 2 End",
+      "type": "NUMBER",
+      "defaultValue": 25
+    },
+    "band2Color": {
+      "label": "Band 2 Color",
+      "type": "COLOR",
+      "defaultValue": "#9bbb59"
+    },
+    "band3Min": {
+      "label": "Band 3 Start",
+      "type": "NUMBER",
+      "defaultValue": 28
+    },
+    "band3Max": {
+      "label": "Band 3 End",
+      "type": "NUMBER",
+      "defaultValue": 40
+    },
+    "band3Color": {
+      "label": "Band 3 Color",
+      "type": "COLOR",
+      "defaultValue": "#c0504d"
+    },
+    "unitLabel": {
+      "label": "Units",
+      "type": "TEXT",
+      "defaultValue": "°C"
+    }
+  }
+}
